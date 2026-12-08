@@ -99,12 +99,6 @@ I don't treat security and privacy as features we bolt on later, or as some othe
 
 When a vulnerability comes up, it's my job to make sure it gets fixed properly, and to explain to the folks outside of Engineering why that's worth the time.
 
-# Personality Type
-
-I don't put too much stock in personality types, but I think 16 Personalities gets pretty close: it pegs me as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
-
-I've also taken Red Bull's Wingfinder assessment, which focuses on strengths at work. Here's my [Wingfinder Passport](https://www.dropbox.com/s/5n44z5cj4bj9j08/RedBull%20Wingfinder%20Passport.pdf?dl=0) (PDF).
-
 # 1:1s {#one-on-ones}
 
 You and I will have 1:1s every week or two, depending on your needs. Your 1:1s are your 1:1s, and we'll discuss the topics that are most important to you. We'll keep a record of these topics in a shared document, and you will drive the meetings. Expect me to ask questions and probe around the areas of your interest, but we'll keep on topic and I will endeavor to not turn these into status updates (unless that's what you want).
@@ -120,6 +114,12 @@ This is also an opportunity for you to get to know me and my particular manageme
 For me personally, no news is good news. I sometimes don't do a good job of letting people know they're successful and meeting expectations because if something is going sideways I'll reach out to you directly. This can sometimes lead to a perceived lack of communication from my direction. I work on over-communicating to try and alleviate this particular flaw, but I still need practice.
 
 I'm a generalist; I know a little bit about a lot of things. I probably don't have the deep knowledge of specific languages or technologies that you have. That's why I hired you 😀! I'm really good at getting to the meat of a problem or asking probing questions to get to the core of an issue ([five whys](https://en.wikipedia.org/wiki/Five_whys)). Lean on me for troubleshooting, getting to the root of an issue, and making sure that we're answering the right "why." I'll lean on you for the technical know-how to make it all magic.
+
+# Personality Type
+
+I don't put too much stock in personality types, but I think 16 Personalities gets pretty close: it pegs me as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
+
+I've also taken Red Bull's Wingfinder assessment, which focuses on strengths at work. Here's my [Wingfinder Passport](https://www.dropbox.com/s/5n44z5cj4bj9j08/RedBull%20Wingfinder%20Passport.pdf?dl=0) (PDF).
 
 # Other Things About Me
 
