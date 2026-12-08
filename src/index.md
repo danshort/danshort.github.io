@@ -75,7 +75,7 @@ I've led, and continue to lead, teams working on technologies with which I have 
 
 I'm going to tell you the truth. All the time. Even if it sucks. I expect you to do the same. This doesn't mean that I'm going to be harsh or unsympathetic. I am always going to lead with compassion and empathy, but I'm still going to deliver the truth. I want you to be open and honest with me, even if it's uncomfortable, and we'll lean on each other in the process.
 
-I'm also going to _always_ assume good intent in async communications. It's too easy to take an off-hand or careless comment as a bald-faced attack. I'll trust that you're being compassionate and candid with async communication until you lead me to believe otherwise.
+I'm also going to _always_ assume good intent in async communications. It's too easy to take an offhand or careless comment as a personal attack. I'll trust that you're being compassionate and candid with async communication until you lead me to believe otherwise.
 
 ## Humor
 
