@@ -132,7 +132,7 @@ I've also taken Red Bull's Wingfinder assessment, which focuses on strengths at 
 
 # Family & Personal Life {#family-and-personal-life}
 
-I grew up in north Texas, moved around a bit with the military after high school, spent time in Oregon and California, and settled in the Austin, Texas area in 2006. I convinced my (now) wife to move from her home state of California, and she's become a converted Texan. I have an adult son looking to get into the movie-making industry.
+I grew up in north Texas, moved around a bit with the military after high school, spent time in Oregon and California, and settled in the Austin, Texas area in 2006. I convinced my (now) wife to move from her home state of California, and she's become a converted Texan. I have a son looking to get into the movie-making industry.
 
 When I'm not at work, I'm usually spending time with my wife and close friends. We cook every meal at home, have a backyard garden where we spend hours to save tens of dollars on groceries, and enjoy making things to make our nest even cozier. We like being away from the metropolitan hustle and bustle but being close enough to grab some sushi or attend a concert or musical when the mood strikes.
 
@@ -144,28 +144,14 @@ I listen to just about any kind of music except for opera and twangy country (I 
 
 I also spend quite a bit of time reading, whether that be ways to improve myself or escapism in fantasy and sci-fi. You can see everything I've read or am reading on [Goodreads](https://www.goodreads.com/user/show/76282116-dan).
 
-# Currently Reading {#currently-reading}
+# Books That Shaped How I Lead {#books}
 
 <blockquote><p lang="en" dir="ltr">We lose the habit of reading because we're afraid of wasting our time. We think we need to be productive and "on the go" at all times. But people are not machines, and you are nourished by naps and fiction and basking in sunlight, no less than by food and drink.</p>&mdash; Owl! at the Library 😴🧙‍♀️ (@SketchesbyBoze) <a href="https://twitter.com/SketchesbyBoze/status/1433489882094178313?ref_src=twsrc%5Etfw">September 2, 2021</a></blockquote>
 
+* [Turn the Ship Around](https://www.amazon.com/Turn-Ship-Around-Turning-Followers-ebook/dp/B00AFPVP0Y/)
 * [Radical Candor](https://www.amazon.com/Radical-Candor-Revised-Kick-Ass-Humanity-ebook/dp/B07P9LPXPT/)
 * [An Elegant Puzzle: Systems of Engineering Management](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186/)
-
-## Next on the List {#next-on-the-list}
-
-* [Click Here to Kill Everybody: Security and Survival in a Hyper-connected World](https://www.amazon.com/Click-Here-Kill-Everybody-Hyper-connected/dp/0393357449/)
-* [Implementing Zero Trust Security in a Digital World](https://www.amazon.com/Implementing-Security-Digital-World-implementation-ebook/dp/B0BF25QS9Z/)
-* [The Leader's Guide to Unconscious Bias](https://www.amazon.com/Leaders-Guide-Unconscious-Bias-High-Performing-ebook/dp/B084GB2W94/)
-* [Influencing Virtual Teams: 17 Tactics That Get Things Done with Your Remote Employees](https://www.amazon.com/Influencing-Virtual-Teams-Tactics-Employees/dp/1530005140/)
-
-## Recently Read {#recently-read}
-
 * [The Ideal Team Player](https://a.co/d/ekFCOAd)
-* [Turn the Ship Around](https://www.amazon.com/Turn-Ship-Around-Turning-Followers-ebook/dp/B00AFPVP0Y/)
 * [The Phoenix Project](https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business-ebook/dp/B078Y98RG8/)
 * [The Unicorn Project](https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving-ebook/dp/B07QT9QR41/)
 * [Orbiting the Giant Hairball](https://www.amazon.com/Orbiting-Giant-Hairball-Corporate-Surviving/dp/0670879835/) (don't buy the Kindle version, the physical version is much better)
-* [The Knife of Never Letting Go](https://www.amazon.com/Knife-Never-Letting-Chaos-Walking-ebook/dp/B0044UHVR2/)
-* [The Last Campaign](https://www.amazon.com/Last-Campaign-Near-Earth-Mysteries-Book-ebook/dp/B07XKS4G3J/)
-* Robert Jordan's [The Wheel of Time](https://www.amazon.com/Wheel-Time-Book-Set-Crossroads/dp/B00132BG7U/)
-* [Stranger in a Strange Land](https://www.amazon.com/Stranger-Strange-Land-Robert-Heinlein-ebook/dp/B000TO0TDK/) (for the 5th or 6th time)
