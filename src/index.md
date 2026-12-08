@@ -132,7 +132,7 @@ I've also taken Red Bull's Wingfinder assessment, which focuses on strengths at 
 
 # Family & Personal Life {#family-and-personal-life}
 
-I grew up in north Texas, moved around a bit with the military after high school, spent time in Oregon and California, and settled in the Austin, Texas area in 2006. I convinced my (now) wife to move from her home state of California, and she's become a converted Texan. I have an adult son looking to get into the movie-making industry.
+I grew up in north Texas, moved around a bit with the military after high school, spent time in Oregon and California, and settled in the Austin, Texas area in 2006. I convinced my (now) wife to move from her home state of California, and she's become a converted Texan. I have a son looking to get into the movie-making industry.
 
 When I'm not at work, I'm usually spending time with my wife and close friends. We cook every meal at home, have a backyard garden where we spend hours to save tens of dollars on groceries, and enjoy making things to make our nest even cozier. We like being away from the metropolitan hustle and bustle but being close enough to grab some sushi or attend a concert or musical when the mood strikes.
 
