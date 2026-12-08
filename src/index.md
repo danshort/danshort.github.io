@@ -20,13 +20,7 @@ If I were going to put my management philosophy on the cover of a book, it would
 * **Healthy:** you aren't getting burnt out. You have adequate time to decompress and spend time with your family (furry or otherwise), nature, or a good book. Your mental health is just as important as your physical health. You know you can come to me with an issue (be it personal or professional), and we'll work through it or get you the resources to work through it.
 * **Successful:** you're doing good work, and you see your work make an impact in production. You have a way forward in your career, and you can improve yourself while improving the business. You're hitting your goals and supporting the business timelines.
 
-I also strive to create a Leader-Leader environment (as opposed to a Leader-Follower organization [see [Turn the Ship Around](https://www.amazon.com/Turn-Ship-Around-Turning-Followers-ebook/dp/B00AFPVP0Y/)]). This style of leadership is particularly important in a fully remote environment, where we aren't always in the same room, and there is little to no direct supervision. When working remotely, team autonomy and clear communication become even more critical. I've found that successful remote teams require:
-
-* Clear documentation of decisions and context
-* Explicit trust in team members to manage their time
-* Asynchronous communication as the default
-* Regular, meaningful connection points that respect time zones
-* A culture where results matter more than hours online
+I also strive to create a Leader-Leader environment (as opposed to a Leader-Follower organization [see [Turn the Ship Around](https://www.amazon.com/Turn-Ship-Around-Turning-Followers-ebook/dp/B00AFPVP0Y/)]). This style of leadership is particularly important in a fully remote environment, where we aren't always in the same room, and there is little to no direct supervision. That only works if we write down our decisions and the context behind them, default to async, and care more about results than hours online.
 
 I can't be involved in every decision, so I rely on my team to make the decisions they can and then let me know where they're going. I won't be micro-managing or assigning specific things for you to work on. I'll work with you to define the goal and let you decide how to get there (with help from me when and where you need it).
 
@@ -35,8 +29,6 @@ I've written some more about my [management history and experience](/management/
 ## Conflict Resolution
 
 Another important part of ensuring that you're happy, healthy, and successful is ensuring that I'm helping you resolve conflicts across teams or technologies. If there is a difference in approach or a misalignment on goals, it will be my job to ensure that your opinion is heard and that there is clear articulation of the potential approaches and documented tradeoffs to help us make informed decisions with our partners in Product and Design. The cliché about Product and Engineering being constantly in tension is a cliché because it's often true. It's my job to help Product understand the constraints under which we're operating, and to ensure that Engineering knows the priorities and can help move Product's priorities forward as quickly and efficiently as possible. Cross-functional alignment isn't always easy, but it's always possible.
-
-When security or vulnerability concerns arise, I ensure they get proper attention and aren't sacrificed for speed or features. Building this balance between security, functionality, and usability is a delicate art that requires constant attention from leadership, and a clear communication of the importance of these fixes to stakeholders outside of Engineering and Security.
 
 Trying to get consensus in large groups is the enemy of progress. We may need to commit to an approach in cases where you, I, a partner, or the team will not agree with it. It is my job to drive a clear direction for next steps so that we can _keep moving forward_. I will work to keep everyone accountable to the decision that was made and escalate when that is not the case. While we may have to go backward and readjust, we will have the learnings from the first approach taken and can apply them to our second attempt. My ultimate goal is to keep forward momentum.
 
@@ -64,8 +56,8 @@ This means that I'm taking the time to learn new approaches to old problems, and
 
 ## Humility and a willingness to say "I don't know" {#humility-and-i-dont-know}
 
-"Humility is not thinking less of yourself, it's thinking of yourself less."
--- Rick Warren
+> "Humility is not thinking less of yourself, it's thinking of yourself less."
+> — Rick Warren
 
 If you don't hear me say "I don't know" at least once a day, you're probably not paying attention. I'm well aware of my own limits and will never lead you to believe I know something I don't. If you assume I'm fully versed on a topic, then you may put too much weight on a decision I've made based on inaccurate information. If you lead me to believe you know something you don't, then I'm going to lean on your supposed expertise and we may end up in a bad spot. We all need to understand each other's limits to ensure that we're making the best choices possible when solving problems.
 
@@ -80,19 +72,6 @@ I'm also going to _always_ assume good intent in async communications. It's too 
 ## Humor
 
 I don't take myself seriously… life is too short. I'm happy to make fun of myself and lean on humor as a way to de-escalate tension and help people understand when I'm being serious or light-hearted in our async text-based work environment. I will `/giphy` the hell out of a conversation where it's warranted (Kristen Bell and Schitt's Creek gifs are my love language).
-
-## Security Mindset and Building Trust
-
-As a leader in technology, I recognize that trust is earned through consistent attention to security and privacy. Throughout my career, I've emphasized a few key principles:
-
-* **Security is everyone's responsibility** - not just a specialized team's concern
-* **Privacy and security are foundational** - not features to be added later
-* **Transparency about security practices** builds trust with users
-* **Good security feels invisible** to users while protecting them completely
-
-I encourage teams to integrate security thinking from the earliest design phases and make it part of our definition of done. In practice, this means regular security reviews, encouraging team members to raise concerns, and working closely with security specialists to implement best practices.
-
-The most secure systems are those built by teams who understand that protecting user data is part of delivering value, not an obstacle to it. This mindset creates the foundation for software that users can trust with their most sensitive information.
 
 # My Expectations
 
@@ -114,11 +93,11 @@ As a manager and leader I will do my best to be available to you during your wor
 
 I expect you to set the same limits. I don't expect you to be available during my work hours, only during your own defined core hours, and to let me know when you won't be. The most frustrating situation for a leader is to be dealing with an emergency and be unable to reach your team when they should be on-call or during their core work hours. I expect you to disconnect when you're not on-call and you're outside your core work hours. You should, ideally, never see a message from me outside of those hours. If I need something I'll set up a scheduled Slack message to contact you when you're back online.
 
-# Personality Type
+## Security
 
-I don't put too much stock in personality types, but I think 16 Personalities gets pretty close: it pegs me as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
+I don't treat security and privacy as features we bolt on later, or as some other team's problem. If we're asking people to trust us with their data, protecting it is part of the job, the same as writing tests. I want security in the conversation from the first design doc, and I want anyone on the team to feel free to raise a concern, no matter how close we are to a deadline.
 
-I've also taken Red Bull's Wingfinder assessment, which focuses on strengths at work. Here's my [Wingfinder Passport](https://www.dropbox.com/s/5n44z5cj4bj9j08/RedBull%20Wingfinder%20Passport.pdf?dl=0) (PDF).
+When a vulnerability comes up, it's my job to make sure it gets fixed properly, and to explain to the folks outside of Engineering why that's worth the time.
 
 # 1:1s {#one-on-ones}
 
@@ -126,15 +105,21 @@ You and I will have 1:1s every week or two, depending on your needs. Your 1:1s a
 
 # Skip-Levels
 
-I hold rotating skip-level 1:1s with my managers' direct reports, ideally speaking with each IC once every month or two. Skip-levels are primarily to make sure that communication is making it through the organization and that we all have a shared vision of where the product and processes are going. This is also an opportunity for individuals in my organization to come to me with issues with their manager or colleagues that might not be filtering up.
+I hold rotating skip-level 1:1s with my managers' direct reports, ideally speaking with each IC once every month or two. Skip-levels are primarily to make sure that communication is making it through the organization and that we all have a shared vision of where the product and processes are going. They're also your chance to come to me with issues with your manager or colleagues that might not be filtering up.
 
-This is also an opportunity for you to get to know me and my particular management style if it's not already spreading out through the organization. You can ask me about my favorite coffee (I'm not picky) or what I'm growing in my garden, in addition to business strategies and long-term roadmaps.
+It's a good time to get to know me and my particular management style, too, if it's not already spreading out through the organization. You can ask me about my favorite coffee (I'm not picky) or what I'm growing in my garden, in addition to business strategies and long-term roadmaps.
 
 # Personality Quirks
 
 For me personally, no news is good news. I sometimes don't do a good job of letting people know they're successful and meeting expectations because if something is going sideways I'll reach out to you directly. This can sometimes lead to a perceived lack of communication from my direction. I work on over-communicating to try and alleviate this particular flaw, but I still need practice.
 
 I'm a generalist; I know a little bit about a lot of things. I probably don't have the deep knowledge of specific languages or technologies that you have. That's why I hired you 😀! I'm really good at getting to the meat of a problem or asking probing questions to get to the core of an issue ([five whys](https://en.wikipedia.org/wiki/Five_whys)). Lean on me for troubleshooting, getting to the root of an issue, and making sure that we're answering the right "why." I'll lean on you for the technical know-how to make it all magic.
+
+# Personality Type
+
+I don't put too much stock in personality types, but I think 16 Personalities gets pretty close: it pegs me as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
+
+I've also taken Red Bull's Wingfinder assessment, which focuses on strengths at work. Here's my [Wingfinder Passport](https://www.dropbox.com/s/5n44z5cj4bj9j08/RedBull%20Wingfinder%20Passport.pdf?dl=0) (PDF).
 
 # Other Things About Me
 
