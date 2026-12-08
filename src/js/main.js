@@ -36,13 +36,8 @@ function generateTableOfContents() {
     tocContainer.innerHTML = '';
 
     headings.forEach(heading => {
-        // Check if heading already has an ID (from markdown-it-attrs)
-        // If not, create a safe ID
-        if (!heading.id) {
-            const headingText = heading.textContent.trim();
-            const sanitizedId = createSafeId(headingText);
-            heading.id = sanitizedId;
-        }
+        const anchorId = getHeadingAnchorId(heading);
+        heading.dataset.tocId = anchorId;
 
         const listItem = document.createElement('li');
         const link = document.createElement('a');
@@ -50,13 +45,54 @@ function generateTableOfContents() {
         // Clean the text for display in TOC
         const displayText = heading.textContent.replace(/#/g, '').trim();
 
-        link.href = `#${heading.id}`;
+        link.href = `#${anchorId}`;
         link.textContent = displayText;
         link.classList.add(`toc-${heading.tagName.toLowerCase()}`);
 
         listItem.appendChild(link);
         tocContainer.appendChild(listItem);
     });
+}
+
+/**
+ * Finds the anchor ID for a heading, so the TOC links to the same anchor as
+ * the heading's own "#" link. The markdown build wraps each heading in a
+ * <section> and puts the ID there, so check the heading first, then its
+ * section. Only when neither has one is an ID generated; those are prefixed
+ * with "toc-" so they can never start with a digit.
+ */
+function getHeadingAnchorId(heading) {
+    if (heading.id) return heading.id;
+
+    const section = heading.parentElement;
+    if (section && section.tagName === 'SECTION' && section.id &&
+        section.firstElementChild === heading) {
+        return section.id;
+    }
+
+    const baseId = `toc-${createSafeId(heading.textContent.replace(/#/g, '')) || 'section'}`;
+    let uniqueId = baseId;
+    let suffix = 2;
+    while (document.getElementById(uniqueId)) {
+        uniqueId = `${baseId}-${suffix++}`;
+    }
+    heading.id = uniqueId;
+    return uniqueId;
+}
+
+/**
+ * Looks up the element a hash points to. Uses getElementById rather than
+ * querySelector, which throws on IDs that aren't valid CSS selectors.
+ */
+function getHashTarget(hash) {
+    if (!hash || hash.length < 2) return null;
+    let id = hash.slice(1);
+    try {
+        id = decodeURIComponent(id);
+    } catch (e) {
+        // Keep the raw value if it isn't valid URI encoding
+    }
+    return document.getElementById(id);
 }
 
 /**
@@ -79,7 +115,7 @@ function createSafeId(text) {
  */
 function setupScrollSpy() {
     // Get all section headings with IDs
-    const sections = Array.from(document.querySelectorAll('.content h1[id], .content h2[id], .content h3[id]'));
+    const sections = Array.from(document.querySelectorAll('.content [data-toc-id]'));
     const tocLinks = document.querySelectorAll('#toc a');
 
     // Update scroll spy on scroll and resize
@@ -113,7 +149,7 @@ function setupScrollSpy() {
 
         // Update active state in TOC
         if (currentSection) {
-            const currentId = currentSection.id;
+            const currentId = currentSection.dataset.tocId;
             tocLinks.forEach(link => {
                 link.classList.remove('active');
                 if (link.getAttribute('href') === `#${currentId}`) {
@@ -153,7 +189,7 @@ function setupSmoothScrolling() {
             e.preventDefault();
 
             const targetId = this.getAttribute('href');
-            const targetElement = document.querySelector(targetId);
+            const targetElement = getHashTarget(targetId);
 
             if (targetElement) {
                 scrollToElement(targetElement);
@@ -207,7 +243,7 @@ function scrollToElement(element) {
  */
 function handleInitialHash() {
     if (window.location.hash) {
-        const targetElement = document.querySelector(window.location.hash);
+        const targetElement = getHashTarget(window.location.hash);
 
         if (targetElement) {
             // Delay to ensure page is fully loaded
