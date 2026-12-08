@@ -116,7 +116,7 @@ I expect you to set the same limits. I don't expect you to be available during m
 
 # Personality Type
 
-I've said before that I don't put too much stock in personality types, but 16 Personalities gets pretty close (I think) as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
+I don't put too much stock in personality types, but I think 16 Personalities gets pretty close: it pegs me as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
 
 [RedBull Wingfinder Passport](https://www.dropbox.com/s/5n44z5cj4bj9j08/RedBull%20Wingfinder%20Passport.pdf?dl=0)
 
