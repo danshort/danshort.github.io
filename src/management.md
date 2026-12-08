@@ -7,7 +7,7 @@ permalink: "management/"
 tags: ["management", "leadership", "expertise"]
 ---
 
-# Engineering Leadership at a Glance {at-a-glance}
+# Engineering Leadership at a Glance {#at-a-glance}
 
 A hiring manager once told me, "Your resume doesn’t reflect the depth of your management experience." They were right. This document aims to correct that by providing a clearer picture of how I lead, what I prioritize, and the kind of environments I build.
 
