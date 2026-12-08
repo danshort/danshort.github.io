@@ -105,9 +105,9 @@ You and I will have 1:1s every week or two, depending on your needs. Your 1:1s a
 
 # Skip-Levels
 
-I hold rotating skip-level 1:1s with my managers' direct reports, ideally speaking with each IC once every month or two. Skip-levels are primarily to make sure that communication is making it through the organization and that we all have a shared vision of where the product and processes are going. This is also an opportunity for individuals in my organization to come to me with issues with their manager or colleagues that might not be filtering up.
+I hold rotating skip-level 1:1s with my managers' direct reports, ideally speaking with each IC once every month or two. Skip-levels are primarily to make sure that communication is making it through the organization and that we all have a shared vision of where the product and processes are going. They're also your chance to come to me with issues with your manager or colleagues that might not be filtering up.
 
-This is also an opportunity for you to get to know me and my particular management style if it's not already spreading out through the organization. You can ask me about my favorite coffee (I'm not picky) or what I'm growing in my garden, in addition to business strategies and long-term roadmaps.
+It's a good time to get to know me and my particular management style, too, if it's not already spreading out through the organization. You can ask me about my favorite coffee (I'm not picky) or what I'm growing in my garden, in addition to business strategies and long-term roadmaps.
 
 # Personality Quirks
 
