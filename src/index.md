@@ -157,13 +157,11 @@ I love tear-jerking dramas and gratuitous action flicks, and pretty much anythin
 
 I listen to just about any kind of music except for opera and twangy country (I grew up in Texas, but I'm a city boy).
 
-I also spend quite a bit of time reading, whether that be ways to improve myself or escapism in fantasy and sci-fi. You can see everything I've read or am reading on my Kindle on my GoodReads list.
+I also spend quite a bit of time reading, whether that be ways to improve myself or escapism in fantasy and sci-fi. You can see everything I've read or am reading on [Goodreads](https://www.goodreads.com/user/show/76282116-dan).
 
 # Currently Reading {#currently-reading}
 
 <blockquote><p lang="en" dir="ltr">We lose the habit of reading because we're afraid of wasting our time. We think we need to be productive and "on the go" at all times. But people are not machines, and you are nourished by naps and fiction and basking in sunlight, no less than by food and drink.</p>&mdash; Owl! at the Library 😴🧙‍♀️ (@SketchesbyBoze) <a href="https://twitter.com/SketchesbyBoze/status/1433489882094178313?ref_src=twsrc%5Etfw">September 2, 2021</a></blockquote>
-
-[GoodReads reading list](https://goodreads.com/danshort)
 
 * [Radical Candor](https://www.amazon.com/Radical-Candor-Revised-Kick-Ass-Humanity-ebook/dp/B07P9LPXPT/)
 * [An Elegant Puzzle: Systems of Engineering Management](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186/)
@@ -176,8 +174,6 @@ I also spend quite a bit of time reading, whether that be ways to improve myself
 * [Influencing Virtual Teams: 17 Tactics That Get Things Done with Your Remote Employees](https://www.amazon.com/Influencing-Virtual-Teams-Tactics-Employees/dp/1530005140/)
 
 ## Recently Read {#recently-read}
-
-[Dan's favorite books »](https://www.goodreads.com/user/show/76282116-dan)
 
 * [The Ideal Team Player](https://a.co/d/ekFCOAd)
 * [Turn the Ship Around](https://www.amazon.com/Turn-Ship-Around-Turning-Followers-ebook/dp/B00AFPVP0Y/)
