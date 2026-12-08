@@ -34,7 +34,7 @@ I've written some more about my [management history and experience](/management/
 
 ## Conflict Resolution
 
-Another important part of ensuring that you're happy, healthy, and successful is ensuring that I'm helping you resolve conflicts across teams or technologies. If there is a difference in approach or a misalignment on goals, it will be my job to ensure that your opinion is heard and that there is clear articulation of the potential approaches and documented tradeoffs to help us make informed decisions with our trio partners. The cliché about Product and Engineering being constantly in tension is a cliché because it's often true. It's my job to help Product understand the constraints under which we're operating, and to ensure that Engineering knows the priorities and can help move Product's priorities forward as quickly and efficiently as possible. Cross-functional alignment isn't always easy, but it's always possible.
+Another important part of ensuring that you're happy, healthy, and successful is ensuring that I'm helping you resolve conflicts across teams or technologies. If there is a difference in approach or a misalignment on goals, it will be my job to ensure that your opinion is heard and that there is clear articulation of the potential approaches and documented tradeoffs to help us make informed decisions with our partners in Product and Design. The cliché about Product and Engineering being constantly in tension is a cliché because it's often true. It's my job to help Product understand the constraints under which we're operating, and to ensure that Engineering knows the priorities and can help move Product's priorities forward as quickly and efficiently as possible. Cross-functional alignment isn't always easy, but it's always possible.
 
 When security or vulnerability concerns arise, I ensure they get proper attention and aren't sacrificed for speed or features. Building this balance between security, functionality, and usability is a delicate art that requires constant attention from leadership, and a clear communication of the importance of these fixes to stakeholders outside of Engineering and Security.
 
@@ -75,7 +75,7 @@ I've led, and continue to lead, teams working on technologies with which I have 
 
 I'm going to tell you the truth. All the time. Even if it sucks. I expect you to do the same. This doesn't mean that I'm going to be harsh or unsympathetic. I am always going to lead with compassion and empathy, but I'm still going to deliver the truth. I want you to be open and honest with me, even if it's uncomfortable, and we'll lean on each other in the process.
 
-I'm also going to _always_ assume good intent in async communications. It's too easy to take an off-hand or careless comment as a bald-faced attack. I'll trust that you're being compassionate and candid with async communication until you lead me to believe otherwise.
+I'm also going to _always_ assume good intent in async communications. It's too easy to take an offhand or careless comment as a personal attack. I'll trust that you're being compassionate and candid with async communication until you lead me to believe otherwise.
 
 ## Humor
 
@@ -112,13 +112,13 @@ I expect everyone on my teams to operate the same way.
 
 As a manager and leader I will do my best to be available to you during your work hours. Operating in a global marketplace with the possibility of engineers on opposite sides of the world working on the same team, this may not always be possible. I set limits on my availability, and will put my devices on DnD when I need to spend time with family or rest and recharge.
 
-I'll expect the latter of you, but not the former. I expect that you'll be available during your defined core work hours, and will let me know when you won't be available. The most frustrating situation for a leader is to be dealing with an emergency and be unable to reach your team when they should be on-call or during their core work hours. I expect you to disconnect when you're not on-call and you're outside your core work hours. You should, ideally, never see a message from me outside of those hours. If I need something I'll set up a scheduled Slack message to contact you when you're back online.
+I expect you to set the same limits. I don't expect you to be available during my work hours, only during your own defined core hours, and to let me know when you won't be. The most frustrating situation for a leader is to be dealing with an emergency and be unable to reach your team when they should be on-call or during their core work hours. I expect you to disconnect when you're not on-call and you're outside your core work hours. You should, ideally, never see a message from me outside of those hours. If I need something I'll set up a scheduled Slack message to contact you when you're back online.
 
 # Personality Type
 
-I've said before that I don't put too much stock in personality types, but 16 Personalities gets pretty close (I think) as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
+I don't put too much stock in personality types, but I think 16 Personalities gets pretty close: it pegs me as an [Assertive Advocate](https://www.16personalities.com/infj-personality) (INFJ-A). Here's my [full profile on 16 Personalities](https://www.16personalities.com/profiles/0a91e592ff94e).
 
-[RedBull Wingfinder Passport](https://www.dropbox.com/s/5n44z5cj4bj9j08/RedBull%20Wingfinder%20Passport.pdf?dl=0)
+I've also taken Red Bull's Wingfinder assessment, which focuses on strengths at work. Here's my [Wingfinder Passport](https://www.dropbox.com/s/5n44z5cj4bj9j08/RedBull%20Wingfinder%20Passport.pdf?dl=0) (PDF).
 
 # 1:1s {#one-on-ones}
 
@@ -157,13 +157,11 @@ I love tear-jerking dramas and gratuitous action flicks, and pretty much anythin
 
 I listen to just about any kind of music except for opera and twangy country (I grew up in Texas, but I'm a city boy).
 
-I also spend quite a bit of time reading, whether that be ways to improve myself or escapism in fantasy and sci-fi. You can see everything I've read or am reading on my Kindle on my GoodReads list.
+I also spend quite a bit of time reading, whether that be ways to improve myself or escapism in fantasy and sci-fi. You can see everything I've read or am reading on [Goodreads](https://www.goodreads.com/user/show/76282116-dan).
 
 # Currently Reading {#currently-reading}
 
 <blockquote><p lang="en" dir="ltr">We lose the habit of reading because we're afraid of wasting our time. We think we need to be productive and "on the go" at all times. But people are not machines, and you are nourished by naps and fiction and basking in sunlight, no less than by food and drink.</p>&mdash; Owl! at the Library 😴🧙‍♀️ (@SketchesbyBoze) <a href="https://twitter.com/SketchesbyBoze/status/1433489882094178313?ref_src=twsrc%5Etfw">September 2, 2021</a></blockquote>
-
-[GoodReads reading list](https://goodreads.com/danshort)
 
 * [Radical Candor](https://www.amazon.com/Radical-Candor-Revised-Kick-Ass-Humanity-ebook/dp/B07P9LPXPT/)
 * [An Elegant Puzzle: Systems of Engineering Management](https://www.amazon.com/Elegant-Puzzle-Systems-Engineering-Management/dp/1732265186/)
@@ -176,8 +174,6 @@ I also spend quite a bit of time reading, whether that be ways to improve myself
 * [Influencing Virtual Teams: 17 Tactics That Get Things Done with Your Remote Employees](https://www.amazon.com/Influencing-Virtual-Teams-Tactics-Employees/dp/1530005140/)
 
 ## Recently Read {#recently-read}
-
-[Dan's favorite books »](https://www.goodreads.com/user/show/76282116-dan)
 
 * [The Ideal Team Player](https://a.co/d/ekFCOAd)
 * [Turn the Ship Around](https://www.amazon.com/Turn-Ship-Around-Turning-Followers-ebook/dp/B00AFPVP0Y/)
