@@ -36,8 +36,6 @@ I've written some more about my [management history and experience](/management/
 
 Another important part of ensuring that you're happy, healthy, and successful is ensuring that I'm helping you resolve conflicts across teams or technologies. If there is a difference in approach or a misalignment on goals, it will be my job to ensure that your opinion is heard and that there is clear articulation of the potential approaches and documented tradeoffs to help us make informed decisions with our partners in Product and Design. The cliché about Product and Engineering being constantly in tension is a cliché because it's often true. It's my job to help Product understand the constraints under which we're operating, and to ensure that Engineering knows the priorities and can help move Product's priorities forward as quickly and efficiently as possible. Cross-functional alignment isn't always easy, but it's always possible.
 
-When security or vulnerability concerns arise, I ensure they get proper attention and aren't sacrificed for speed or features. Building this balance between security, functionality, and usability is a delicate art that requires constant attention from leadership, and a clear communication of the importance of these fixes to stakeholders outside of Engineering and Security.
-
 Trying to get consensus in large groups is the enemy of progress. We may need to commit to an approach in cases where you, I, a partner, or the team will not agree with it. It is my job to drive a clear direction for next steps so that we can _keep moving forward_. I will work to keep everyone accountable to the decision that was made and escalate when that is not the case. While we may have to go backward and readjust, we will have the learnings from the first approach taken and can apply them to our second attempt. My ultimate goal is to keep forward momentum.
 
 # What do I value most? {#what-do-i-value}
@@ -81,19 +79,6 @@ I'm also going to _always_ assume good intent in async communications. It's too 
 
 I don't take myself seriously… life is too short. I'm happy to make fun of myself and lean on humor as a way to de-escalate tension and help people understand when I'm being serious or light-hearted in our async text-based work environment. I will `/giphy` the hell out of a conversation where it's warranted (Kristen Bell and Schitt's Creek gifs are my love language).
 
-## Security Mindset and Building Trust
-
-As a leader in technology, I recognize that trust is earned through consistent attention to security and privacy. Throughout my career, I've emphasized a few key principles:
-
-* **Security is everyone's responsibility** - not just a specialized team's concern
-* **Privacy and security are foundational** - not features to be added later
-* **Transparency about security practices** builds trust with users
-* **Good security feels invisible** to users while protecting them completely
-
-I encourage teams to integrate security thinking from the earliest design phases and make it part of our definition of done. In practice, this means regular security reviews, encouraging team members to raise concerns, and working closely with security specialists to implement best practices.
-
-The most secure systems are those built by teams who understand that protecting user data is part of delivering value, not an obstacle to it. This mindset creates the foundation for software that users can trust with their most sensitive information.
-
 # My Expectations
 
 I won't ask you to do something I'm not willing to do or hold you to a standard to which I don't hold myself. I won't take advantage of something that I don't also allow you to take advantage of.
@@ -113,6 +98,12 @@ I expect everyone on my teams to operate the same way.
 As a manager and leader I will do my best to be available to you during your work hours. Operating in a global marketplace with the possibility of engineers on opposite sides of the world working on the same team, this may not always be possible. I set limits on my availability, and will put my devices on DnD when I need to spend time with family or rest and recharge.
 
 I expect you to set the same limits. I don't expect you to be available during my work hours, only during your own defined core hours, and to let me know when you won't be. The most frustrating situation for a leader is to be dealing with an emergency and be unable to reach your team when they should be on-call or during their core work hours. I expect you to disconnect when you're not on-call and you're outside your core work hours. You should, ideally, never see a message from me outside of those hours. If I need something I'll set up a scheduled Slack message to contact you when you're back online.
+
+## Security
+
+I don't treat security and privacy as features we bolt on later, or as some other team's problem. If we're asking people to trust us with their data, protecting it is part of the job, the same as writing tests. I want security in the conversation from the first design doc, and I want anyone on the team to feel free to raise a concern, no matter how close we are to a deadline.
+
+When a vulnerability comes up, it's my job to make sure it gets fixed properly, and to explain to the folks outside of Engineering why that's worth the time.
 
 # Personality Type
 
