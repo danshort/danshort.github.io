@@ -86,13 +86,19 @@ function getHeadingAnchorId(heading) {
  */
 function getHashTarget(hash) {
     if (!hash || hash.length < 2) return null;
-    let id = hash.slice(1);
+    const id = hash.slice(1);
+
+    // Try the ID as written first: generated IDs can contain literal
+    // percent-encoding (for example "%2C" for a comma in a heading)
+    const exactMatch = document.getElementById(id);
+    if (exactMatch) return exactMatch;
+
     try {
-        id = decodeURIComponent(id);
+        return document.getElementById(decodeURIComponent(id));
     } catch (e) {
-        // Keep the raw value if it isn't valid URI encoding
+        // Not valid URI encoding, so there is nothing else to try
+        return null;
     }
-    return document.getElementById(id);
 }
 
 /**
