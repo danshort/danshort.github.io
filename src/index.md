@@ -112,7 +112,7 @@ I expect everyone on my teams to operate the same way.
 
 As a manager and leader I will do my best to be available to you during your work hours. Operating in a global marketplace with the possibility of engineers on opposite sides of the world working on the same team, this may not always be possible. I set limits on my availability, and will put my devices on DnD when I need to spend time with family or rest and recharge.
 
-I'll expect the latter of you, but not the former. I expect that you'll be available during your defined core work hours, and will let me know when you won't be available. The most frustrating situation for a leader is to be dealing with an emergency and be unable to reach your team when they should be on-call or during their core work hours. I expect you to disconnect when you're not on-call and you're outside your core work hours. You should, ideally, never see a message from me outside of those hours. If I need something I'll set up a scheduled Slack message to contact you when you're back online.
+I expect you to set the same limits. I don't expect you to be available during my work hours, only during your own defined core hours, and to let me know when you won't be. The most frustrating situation for a leader is to be dealing with an emergency and be unable to reach your team when they should be on-call or during their core work hours. I expect you to disconnect when you're not on-call and you're outside your core work hours. You should, ideally, never see a message from me outside of those hours. If I need something I'll set up a scheduled Slack message to contact you when you're back online.
 
 # Personality Type
 
